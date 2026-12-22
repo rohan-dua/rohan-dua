@@ -8,7 +8,7 @@
 
 | **Domain** | **Technologies** |
 | :------------------ | :------------------------------------------------------------------------------- |
-| **Cloud & DevOps** | `Terraform` • `Azure` • `AWS` • `Kubernetes (AKS)` • `Docker` • `Ansible`        |
+| **Cloud & DevOps** | `CI-CD` • `Azure` • `AWS` • `Kubernetes (AKS)` • `Docker`                       |  
 | **AI & Backend** | `Node.js` • `TypeScript` • `Python` • `LangGraph` • `Pinecone` • `Mongo`          |
 | **Frontend & Tools**| `React` • `Next.js` • `PostgreSQL` • `Redis` • `CI/CD Pipelines`                |
 
@@ -17,7 +17,6 @@
 ### 🌟 Featured Impact Projects
 
 * **[Pantry Pilot](https://github.com/rohan-dua/pantry-pilot)**: An AI-driven inventory engine using Vector Search and LangGraph for intelligent resource management.
-* **[Enterprise AKS Provisioning](https://github.com/rohan-dua/aks-cluster-provision-terraform)**: Production-grade Terraform modules for multi-environment Kubernetes clusters on Azure.
 * **[SiftHire](https://github.com/rohan-dua/SiftHire)**: Leveraging NLP to streamline recruitment workflows and candidate matching.
 
 ---
