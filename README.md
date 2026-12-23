@@ -1,4 +1,4 @@
-# 🚀 Rohan Dua | DevOps & Full-Stack Architect
+# 🚀 Rohan Dua | Full-Stack Architect & DevOps
 
 **Bridging the gap between scalable code and robust infrastructure.** I build high-performance applications and automate the clouds they run on. Currently obsessed with the intersection of **AI Agents** and **Cloud Native Ecosystems**.
 
